@@ -1,0 +1,18 @@
+// Reference only: merge these sections into your generated android/app/build.gradle.kts.
+// Do not replace the whole generated file blindly.
+android {
+    flavorDimensions += "environment"
+    productFlavors {
+        create("development") {
+            dimension = "environment"
+            applicationIdSuffix = ".dev"
+            versionNameSuffix = "-dev"
+        }
+        create("production") {
+            dimension = "environment"
+        }
+    }
+}
+
+// For release signing, load passwords and keystore paths from an untracked
+// key.properties file or CI secrets. Never commit the keystore/passwords.
