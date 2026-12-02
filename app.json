@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "CampusCare",
+    "slug": "campuscare-week4",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "CampusCare uses the camera to attach photos to campus reports.",
+        "NSLocationWhenInUseUsageDescription": "CampusCare uses your location to identify where an issue occurred.",
+        "NSPhotoLibraryUsageDescription": "CampusCare lets you select a photo for a report."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CampusCare to select a report photo.",
+          "cameraPermission": "Allow CampusCare to take a report photo."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow CampusCare to add the issue location."
+        }
+      ],
+      "expo-document-picker",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
