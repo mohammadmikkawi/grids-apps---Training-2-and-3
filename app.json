@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ProductHub",
+    "slug": "producthub-week5",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F6FA"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.training.producthub"
+    },
+    "android": {
+      "package": "com.training.producthub"
+    },
+    "plugins": ["expo-secure-store"]
+  }
+}
