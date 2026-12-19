@@ -1,0 +1,1 @@
+{"name":"week11-challenges","private":true,"type":"module","scripts":{"test":"node --experimental-strip-types --test tests/core.test.mjs"}}

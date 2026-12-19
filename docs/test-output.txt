@@ -1,0 +1,26 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> node --experimental-strip-types --test tests/core.test.mjs
+
+✔ async: stable order, limited concurrency (32.059568ms)
+✔ async: rejected worker does not cancel peers (0.486773ms)
+✔ async: empty inputs and invalid limit (0.395676ms)
+✔ retry: recovery with exponential delays (0.418049ms)
+✔ retry: permanent client errors are not retried (0.138669ms)
+✔ retry: bounded failures (0.158008ms)
+✔ retry: invalid attempts rejected (0.085479ms)
+✔ outbox: duplicate id does not enqueue twice (0.169385ms)
+✔ outbox: invalid empty text rejected (0.204478ms)
+✔ outbox: failed item remains after successful checkpoint (0.284619ms)
+✔ outbox: replay after failed checkpoint retains identical id (0.169515ms)
+✔ events: duplicate messages ignored (0.135674ms)
+✔ events: only latest messages retained (0.078518ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 245.12532

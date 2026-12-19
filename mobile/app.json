@@ -1,0 +1,1 @@
+{"expo":{"name":"Week 11 Mobile Labs","slug":"week11-mobile-labs","version":"1.0.0","web":{"bundler":"metro"},"plugins":["expo-notifications"],"android":{"package":"com.training.week11labs"},"ios":{"bundleIdentifier":"com.training.week11labs"}}}
