@@ -1,0 +1,51 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> releasetrack@1.0.0 test:ui
+> jest --runInBand
+
+  console.warn
+    SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/th3rdwave/react-native-safe-area-context
+
+      44 |   const advance=(id:string)=>setState(prev=>({...prev,issues:prev.issues.map(i=>i.id===id?{...i,status:nextStatus(i.status)}:i)}));
+      45 |   const toggle=(id:string)=>setState(prev=>({...prev,checks:prev.checks.map(c=>c.id===id?{...c,done:!c.done}:c)}));
+    > 46 |   return <SafeAreaView style={s.safe}><KeyboardAvoidingView behavior={Platform.OS==='ios'?'padding':undefined} style={s.shell}>
+         |           ^
+      47 |     <View style={s.header}><View><Text style={s.eyebrow}>QUALITY ASSURANCE</Text><Text style={s.logo}>ReleaseTrack</Text></View><View style={s.version}><Text style={s.versionText}>v1.0</Text></View></View>
+      48 |     {!loaded?<View style={s.center}>{storageError?<><Text style={s.error}>{storageError}</Text><Button label="Retry load" onPress={retryLoad}/></>:<ActivityIndicator color={accent}/>}</View>:<>
+      49 |       {storageError!==''&&<View style={s.warning}><Text style={s.error}>{storageError}</Text><Button secondary label="Save again" onPress={()=>setState(prev=>({...prev}))}/></View>}
+
+      at warn (node_modules/react-native/Libraries/Utilities/warnOnce.js:27:11)
+      at Object.warnOnce [as SafeAreaView] (node_modules/react-native/index.js:92:5)
+      at SafeAreaView (App.tsx:46:11)
+      at Object.react-stack-bottom-frame (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13976:20)
+      at renderWithHooks (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2866:22)
+      at updateFunctionComponent (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:6006:19)
+      at beginWork (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7474:18)
+      at runWithFiberInDEV (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:1574:13)
+      at performUnitOfWork (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10972:22)
+      at workLoopSync (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10816:41)
+      at renderRootSync (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10797:11)
+      at performWorkOnRoot (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10349:13)
+      at performWorkOnRootViaSchedulerTask (node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2094:7)
+      at flushActQueue (node_modules/react/cjs/react.development.js:566:34)
+      at Object.<anonymous>.process.env.NODE_ENV.exports.act (node_modules/react/cjs/react.development.js:859:10)
+      at actImplementation (node_modules/@testing-library/react-native/src/act.ts:30:25)
+      at renderWithAct (node_modules/@testing-library/react-native/src/render-act.ts:13:11)
+      at renderInternal (node_modules/@testing-library/react-native/src/render.tsx:69:33)
+      at renderInternal (node_modules/@testing-library/react-native/src/render.tsx:44:10)
+      at Object.<anonymous> (ui-tests/app.test.js:7:9)
+      at asyncGeneratorStep (node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at Object.<anonymous> (node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+
+PASS ui-tests/app.test.js
+  ✓ create form rejects short inputs (223 ms)
+  ✓ valid defect is shown and saved (82 ms)
+  ✓ checklist changes readiness progress (120 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        1.329 s
+Ran all test suites.

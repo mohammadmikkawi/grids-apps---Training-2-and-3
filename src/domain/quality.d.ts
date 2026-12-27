@@ -1,0 +1,13 @@
+export type Severity = 'Low' | 'Medium' | 'High' | 'Critical';
+export type Status = 'Open' | 'In progress' | 'Resolved';
+export type Issue = {id:string; title:string; severity:Severity; description:string; status:Status; createdAt:string};
+export type Check = {id:string; label:string; done:boolean};
+export type State = {version:1; issues:Issue[]; checks:Check[]};
+export const SEVERITIES: Severity[];
+export const STATUSES: Status[];
+export function validateIssue(title:string,severity:string,description:string):string|null;
+export function createIssue(title:string,severity:Severity,description:string,id:string,createdAt:string):Issue;
+export function nextStatus(status:Status):Status;
+export function filterIssues(issues:Issue[],filter:Status|'All',query:string):Issue[];
+export function getReadiness(issues:Issue[],checks:Check[]):{total:number;open:number;blockers:number;passed:number;totalChecks:number;ready:boolean};
+export function parseState(raw:string):State;

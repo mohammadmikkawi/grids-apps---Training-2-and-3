@@ -1,0 +1,28 @@
+
+> releasetrack@1.0.0 test
+> node --test tests/*.test.cjs
+
+✔ reject empty or short title (1.200135ms)
+✔ reject invalid severity (0.130007ms)
+✔ reject short description (0.152731ms)
+✔ reject excessive lengths (0.245622ms)
+✔ creation trims input and opens defect (0.200373ms)
+✔ invalid defect cannot be constructed (0.383039ms)
+✔ valid transitions and reopen (0.137278ms)
+✔ reject invalid transitions (0.13254ms)
+✔ filter search and status (0.442499ms)
+✔ high and critical unresolved issues block readiness (0.338993ms)
+✔ incomplete checks block release (0.13842ms)
+✔ resolved blockers plus passed checklist permits release (0.151208ms)
+✔ empty checklist is not ready (0.095434ms)
+✔ low open issue is not a configured blocker (0.072109ms)
+✔ stored state roundtrip (0.979091ms)
+✔ invalid storage rejected (0.200143ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 126.80092
